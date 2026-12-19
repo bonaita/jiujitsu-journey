@@ -22,3 +22,16 @@ http://localhost:8000 no navegador. A primeira visita online prepara o cache.
 Links externos exigem internet. Referências visuais e vídeos são buscas,
 não curadoria verificada. Conteúdo baseado na apostila Almeida JJ,
 páginas 2–4 e 22, com explicações complementares.
+
+## Recursos
+- Perfil editável: iniciante ou praticante, faixa, grau atual opcional e objetivo.
+- Guia teórico em seis módulos, caderno de 28 perguntas e simulado de dez questões.
+  As perguntas da apostila são referência complementar, não uma prova oficial
+  para todas as faixas. Perguntas sobre dirigentes, equipes e resultados exigem
+  consulta atualizada; as regras gerais têm links às fontes oficiais.
+- Biblioteca com pesquisa sem distinção de acentos, filtro por grau e favoritos.
+- Diário de atividades com data, tipo, duração, anotações e histórico.
+- Exportação de backup JSON do perfil ativo e importação como novo perfil,
+  preservando os perfis existentes. Os backups contêm dados pessoais locais:
+  devem ser guardados de forma privada, e não enviados a terceiros.
+- As 33 técnicas detalhadas continuam limitadas aos graus 1 e 2 da faixa branca.
