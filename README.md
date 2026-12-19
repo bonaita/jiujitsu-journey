@@ -1,2 +1,2 @@
-# jiujitsu-journey
-Aplicativo de estudos e graduação de Jiu-Jitsu.
+# Jiu-Jitsu Journey
+PWA estática, sem dependências. Publique todos os arquivos em hospedagem HTTPS (ex.: GitHub Pages). No iPhone, abra a URL no Safari, Compartilhar > Adicionar à Tela de Início. Para teste local: python -m http.server 8000 dentro da pasta e abra http://localhost:8000 no computador. Progresso localStorage, sem sincronização; limpar dados pode apagar progresso. Offline após cache inicial; links externos exigem internet. Referências visuais e vídeos são buscas externas, não curadoria verificada. Não testado em iPhone físico. Conteúdo baseado na apostila Almeida JJ, páginas 2–4 e 22, com explicações complementares.
