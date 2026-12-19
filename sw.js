@@ -1,4 +1,4 @@
-const CACHE = 'jj-journey-v3-almeida-profile';
+const CACHE = 'jj-journey-v4-multi-profile';
 const ASSETS = [
   './', './index.html', './manifest.json', './logo-almeida.webp',
   './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon.png'
